@@ -44,15 +44,7 @@ Soy Sebastián Vidal, científico de datos junior con orientación a la física 
     <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/streamlit/streamlit-original.svg" />
   </kbd>
 
-  <kbd>
-    <kbd>MLOps & Cloud</kbd>
-    <br><br>
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" />
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" />
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" />
-    <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" />
-    <img width="30px" src="snowflake_logo.svg" alt="Snowflake" />
-  </kbd>
+
 
   <kbd>
     <kbd>Tools</kbd>
