@@ -21,7 +21,7 @@ Soy Sebastián Vidal, científico de datos junior con orientación a la física 
   <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
   <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" />
   <img width="30px" src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Gnu-octave-logo.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" />
-  <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" />
+  
 </kbd>
 
 
