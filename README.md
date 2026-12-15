@@ -2,6 +2,8 @@
 ¡Hola! 👋
 
 Soy Sebastián Vidal, científico de datos junior con orientación a la física del entorno. Me apasiona modelar sistemas físicos, analizar datos complejos y transformarlos en información clara y soluciones listas para implementar.
+
+
 🛠️ Herramientas principales: Python, MATLAB / GNU Octave y adquisición de datos con sensores.
 
 
