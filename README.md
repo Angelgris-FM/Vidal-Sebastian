@@ -19,7 +19,7 @@ Soy Sebastián Vidal, científico de datos junior con orientación a la física 
   <kbd>Programming Languages</kbd>
   <br><br>
   <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
-  <img width="30px" src="https://jsdelivr.net.svg" />
+  <img width="30px" src="https://jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" />
   <img width="30px" src="https://wikimedia.org.svg" />
   <img width="30px" src="https://jsdelivr.net.svg" />
 </kbd>
