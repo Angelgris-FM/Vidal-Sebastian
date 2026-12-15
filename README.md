@@ -1,14 +1,15 @@
-## ¡Hola! 👋
 
-Soy **Sebastian Vidal**, un **científico de datos junior** apasionado por transformar datos complejos en información valiosa y soluciones listas para su implementación.
+¡Hola! 👋
 
----
+Soy Sebastián Vidal, científico de datos junior con orientación a la física del entorno. Me apasiona modelar sistemas físicos, analizar datos complejos y transformarlos en información clara y soluciones listas para implementar.
+🛠️ Herramientas principales: Python, MATLAB / GNU Octave y adquisición de datos con sensores.
 
-### 🚀 About Me
-- 🧠 Con destreza en el flujo completo de procesamiento de datos,desde la adquisicion por medio de sensores
-- su limpieza y analisis exploratorio **EDA** , para su posterior implementacion con herramientas de  **Machine Learning**,  y armado de **Pipelines**
-- 💻 Experiencia en **Python** y **MATLAB/OCTAVE** 
-- 🤖 Passionate about **neural networks**, with hands-on experience using **LSTM**, **CNN**, **GNN**, **Transformers**, and **Autoencoders**
+
+🚀 Sobre mi
+
+• 🧠 Experiencia en el flujo completo de datos, desde su adquisición con sensores hasta su limpieza y Análisis Exploratorio (EDA).
+
+• ⚙️ Desarrollo de modelos de Machine Learning y armado de Pipelines 
 
 ---
 
