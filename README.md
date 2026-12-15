@@ -5,8 +5,8 @@ Soy **Sebastian Vidal**, un **científico de datos junior** apasionado por trans
 ---
 
 ### 🚀 About Me
-- 🎓 Master's student in **Data Science at IMT Mines Albi**
-- 🧠 Con destreza en **Machine Learning**, **Data Pipelines**
+- 🧠 Con destreza en el flujo completo de procesamiento de datos,desde la adquisicion por medio de sensores
+- su limpieza y analisis exploratorio **EDA** , para su posterior implementacion con herramientas de  **Machine Learning**,  y armado de **Pipelines**
 - 💻 Experiencia en **Python** y **MATLAB/OCTAVE** 
 - 🤖 Passionate about **neural networks**, with hands-on experience using **LSTM**, **CNN**, **GNN**, **Transformers**, and **Autoencoders**
 
